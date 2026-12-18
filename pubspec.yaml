@@ -1,0 +1,40 @@
+name: rekat
+description: "REKAT • Simulasi pendampingan sekolah"
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.5.6
+  flutter_svg: ^2.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+    - assets/licenses/
+  fonts:
+    - family: Instrument
+      fonts:
+        - asset: assets/instrument-sans.ttf
+    - family: Mono
+      fonts:
+        - asset: assets/red-hat-mono.ttf
+    - family: Symbols
+      fonts:
+        - asset: assets/material-symbols.ttf
+    - family: Fredoka
+      fonts:
+        - asset: assets/Fredoka-Variable.ttf
+    - family: FredokaOne
+      fonts:
+        - asset: assets/FredokaOne-Regular.ttf

@@ -1,0 +1,17 @@
+<svg
+            viewBox="0 0 352 64"
+            fill="none"
+            aria-hidden="true"
+            class="absolute bottom-0 left-0 w-full pointer-events-none"
+          >
+            <path
+              d="M0 64V44C14 36 32 37 44 47C55 33 78 33 90 48C104 42 121 47 128 64H0Z"
+              fill="#FFFFFF"
+              fill-opacity="0.35"
+            ></path>
+            <path
+              d="M210 64C217 44 238 35 258 43C272 28 298 30 310 47C324 39 342 42 352 54V64H210Z"
+              fill="#FFFFFF"
+              fill-opacity="0.4"
+            ></path>
+          </svg>

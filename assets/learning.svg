@@ -1,0 +1,23 @@
+<svg
+              width="58"
+              height="44"
+              viewBox="0 0 58 44"
+              fill="none"
+              aria-hidden="true"
+            >
+              <g transform="rotate(-7 26 22)">
+                <rect
+                  x="6"
+                  y="8"
+                  width="40"
+                  height="28"
+                  rx="8"
+                  fill="#7D6BF2"
+                ></rect>
+                <path d="M22 16L33 22L22 28V16Z" fill="#FFFFFF"></path>
+              </g>
+              <path
+                d="M47 8L48.5 3.5L50 8L54.5 9.5L50 11L48.5 15.5L47 11L42.5 9.5L47 8Z"
+                fill="#F5B731"
+              ></path>
+            </svg>
