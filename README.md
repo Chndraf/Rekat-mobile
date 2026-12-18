@@ -1,65 +1,90 @@
-# REKAT v1.8 untuk Android
+# REKAT Mobile
 
-Prototipe Flutter untuk menguji tampilan dan interaksi di satu perangkat. Kode layar mengikuti nama folder HTML tanpa garis bawah, misalnya s_02_beranda_siswa menjadi s02. Daftar 77 kode ada di test/screens.txt.
+**Ruang Edukasi, Kolaborasi, dan Aksi Terpadu Anti Perundungan**
 
-## Mencoba akun
+REKAT adalah prototipe Flutter untuk Android yang mempertemukan siswa, Guru BK, Dinas, dan orang tua dalam alur pendampingan sekolah. Proyek ini mengadaptasi 77 layar prototipe HTML REKAT v1.8 dan menambahkan layar izin lokasi untuk siswa.
 
-Ketuk **Akun uji** pada halaman masuk, lalu pilih nama untuk mengisi email dan kata sandi. Semua akun contoh menggunakan `Rekat123!`.
+| Beranda siswa | Izin lokasi |
+| :---: | :---: |
+| <img src="docs/walkthrough/tour-s02-0.png" alt="Reka menyorot kartu Ruang Cerita pada beranda siswa" width="240"> | <img src="docs/walkthrough/izin-lokasi.png" alt="Halaman izin lokasi dengan maskot Reka dan pilihan Nanti saja" width="240"> |
 
-| Akses | Email |
-|---|---|
-| Raka Pratama, siswa | putra@rekat.test |
-| Ara Putri, siswa | putri@rekat.test |
-| Bu Debby, Guru BK | guru@rekat.test |
-| Ibu Ratna, Dinas | dinas@rekat.test |
-| Ibu Tia, wali Ara | wali@rekat.test |
+[Lihat seluruh pratinjau walkthrough](docs/walkthrough) · [Buka perbandingan HTML dan Flutter](Perbandingan%20REKAT.html)
 
-Pilih Profil lalu Keluar untuk berganti akun tanpa menutup aplikasi. Gunakan data rekaan. Semua perubahan data latihan hilang saat proses aplikasi dimulai ulang. Hanya progres panduan dan pengenalan yang disimpan di perangkat. Ikon tanda tanya atau maskot di kanan atas membuka kembali panduan di layar aktif.
+## Menjalankan proyek
 
-## Tur fitur bersama Reka
-
-Build ini mereset progres tur serta pengenalan untuk putra, putri, guru, dinas, dan wali satu kali saat pertama dijalankan. Data preferensi lainnya dipertahankan. Reset tidak diulang setiap membuka aplikasi.
-
-Setelah siswa masuk atau mendaftar, tiga halaman pengenalan dimulai dari “Mulai dari ceritamu”. Layar izin lokasi tampil sesudah “Belajar lewat video”, sebelum beranda. Jika pengenalan dilewati, siswa tetap melewati layar izin lokasi. Tombol Langsung cerita juga melewati layar izin lokasi sebelum membuka Ruang Cerita. Tombol Izinkan lokasi membuka dialog izin Android. Pilihan perkiraan, presisi, penolakan, dan Pengaturan ditangani. Kode ini memeriksa izin tanpa membaca koordinat. Kontak wali wajib dan nomor divalidasi saat mendaftar serta menyimpan profil.
-
-Tur otomatis hanya muncul saat pertama kali membuka halaman utama yang ada di navbar setiap peran. Penjelasan navbar hanya disertakan pada tur beranda. Login dan registrasi tidak memiliki walkthrough maupun tombol Panduan. Di halaman lain, tur tersedia ketika pengguna mengetuk ikon bantuan atau maskot Panduan.
-
-Reka menyorot satu fitur dan memburamkan bagian lain. Gunakan **Lanjut** atau panah kembali untuk berpindah. **Lewati** dan **Selesai** menutup tur serta mengembalikan posisi gulir. Tombol kembali Android juga menutup tur. Ketukan pada fitur yang disorot tidak menjalankan tindakan selama tur berlangsung.
-
-Status selesai atau dilewati disimpan per akun dan layar. Layar sebelum login berbagi status tamu. Tur versi baru memiliki kunci penyimpanan sendiri sehingga akun uji lama bisa langsung mencobanya. Pengenalan tiga halaman siswa tetap tersedia dari Profil.
-
-## Skenario uji
-
-1. Masuk sebagai Ara, kirim pesan melalui Ruang Cerita. Masuk sebagai Bu Debby, pilih Konsultasi lalu Ara untuk membalas. Raka memiliki percakapan terpisah.
-2. Tulis cerita di Komunitas. Masuk sebagai Dinas, periksa antrean, samarkan identitas dan setujui cerita. Buka Komunitas sebagai Raka.
-3. Buat laporan ke Dinas sebagai Guru BK. Jawab melalui Laporan masuk sebagai Dinas. Percakapan Koordinasi disimpan terpisah.
-4. Uji SOS sebagai siswa. Guru BK dapat memperbarui status. Periksa riwayat di profil siswa. Dinas hanya melihat pemberitahuan terbatas.
-5. Kirim laporan keluarga dari Guru BK lalu masuk sebagai wali Ara untuk membaca hasilnya.
-
-## Struktur
-
-Perpindahan tab utama mempertahankan navbar pada tempatnya. Isi tab memakai fade 260 ms, sedangkan indikator, ukuran ikon aktif, dan label navbar beranimasi bersama. Halaman detail menggunakan fade dan pergeseran horizontal pendek yang sama saat dibuka dan ditutup. Pengaturan aksesibilitas untuk mengurangi animasi dihormati. Implementasi transisi terpusat di lib/motion.dart.
-
-- lib/main.dart mengatur tema dan rute. lib/shell.dart memuat navigasi.
-- lib/tour.dart memuat sorotan, pengguliran, dan kontrol tur. Tandai widget dengan `.explain(judul, penjelasan)` untuk menambahkan langkah. Judul berulang dalam satu layar hanya ditampilkan sekali. Gunakan `last: true` untuk memindahkan langkah ke akhir tur.
-- lib/design.dart menyatukan warna, tipografi, ornamen, dan komponen dari HTML.
-- lib/homes.dart memuat beranda setiap peran.
-- lib/demo.dart memuat akun dan data latihan dalam memori.
-- lib/account.dart memuat autentikasi lokal dan profil.
-- lib/student.dart memuat beranda, komunitas, dan simulasi SOS.
-- lib/staff.dart memuat percakapan, laporan, moderasi, dan panduan keluarga.
-- lib/education.dart memuat presentasi 16 detik, editor, dan kuis.
-
-## Menjalankan
+Siapkan Flutter dengan Dart yang memenuhi batas di [pubspec.yaml](pubspec.yaml), Android SDK, dan JDK 17. Untuk perangkat fisik, aktifkan USB debugging dan setujui permintaan otorisasi yang muncul di perangkat.
 
 ```sh
+git clone https://github.com/Chndraf/Rekat-mobile.git
+cd Rekat-mobile
+flutter doctor -v
 flutter pub get
-flutter analyze
-flutter test
 flutter devices
-flutter run
+flutter run -d <device-id>
 ```
 
-## Batas pengujian
+Ganti `<device-id>` dengan ID Android yang ditampilkan oleh `flutter devices`. Emulator Android juga dapat digunakan. Repo ini privat, jadi akun GitHub yang dipakai untuk clone perlu akses ke repo.
 
-Tata letak disesuaikan dengan komponen Flutter. Materi memakai slide animasi dengan maskot dan satu soal per materi buatan Guru BK atau Dinas. Dua video contoh siswa memiliki dua soal. Pemilihan bukti menggunakan contoh. Pengaturan lokasi tidak membaca GPS. Belum ada autentikasi server, penyimpanan data kasus, notifikasi push, unggahan media, atau layanan darurat. SOS tidak mengirim bantuan. Jangan memakai data siswa nyata.
+## Akun dan alur yang bisa dicoba
+
+Di halaman masuk, ketuk **Pilih akun** untuk mengisi kredensial otomatis. Kata sandi semua akun contoh adalah `Rekat123!`.
+
+| Peran | Akun | Fitur yang dapat ditinjau |
+| --- | --- | --- |
+| Siswa putra · Raka Pratama | `putra@rekat.test` | Ruang Cerita, Komunitas, Edukasi, SOS, dan Profil |
+| Siswa putri · Ara Putri | `putri@rekat.test` | Alur siswa dan percakapan yang sudah memiliki pesan contoh |
+| Guru BK · Bu Debby | `guru@rekat.test` | Konsultasi, catatan internal, SOS, koordinasi, dan laporan |
+| Dinas · Ibu Ratna | `dinas@rekat.test` | Laporan Guru BK, moderasi komunitas, koordinasi, dan edukasi |
+| Orang tua · Ibu Tia | `wali@rekat.test` | Rumah REKAT, materi keluarga, dan laporan perkembangan Ara |
+
+Untuk melihat hasil lintas peran, pilih **Profil → Keluar** lalu masuk sebagai akun lain tanpa menutup proses aplikasi.
+
+1. **Ruang Cerita.** Kirim pesan sebagai Ara. Masuk sebagai Bu Debby, buka Konsultasi, pilih Ara, lalu balas. Akun Raka memiliki percakapan terpisah.
+2. **Moderasi.** Tulis cerita sebagai siswa. Masuk sebagai Dinas, tinjau cerita, samarkan identitas bila perlu, lalu setujui. Periksa hasilnya dari Komunitas siswa.
+3. **Laporan.** Buat laporan ke Dinas sebagai Guru BK, lalu jawab dari akun Dinas. Laporan orang tua memiliki alur terpisah dan muncul di akun wali yang terkait.
+4. **SOS.** Buat permintaan contoh sebagai siswa, perbarui status dari akun Guru BK, lalu lihat perubahannya di Riwayat SOS siswa. Pemberitahuan Dinas menampilkan informasi terbatas.
+5. **Edukasi.** Buka materi sebagai siswa atau orang tua dan kerjakan kuis. Guru BK dan Dinas dapat membuat serta menerbitkan materi untuk audiens pilihan.
+
+## Onboarding, izin lokasi, dan navigasi
+
+Setelah login atau registrasi siswa, urutannya adalah **Mulai dari ceritamu → Siapa yang membaca? → Belajar lewat video → Izin lokasi → Beranda**. Jika siswa melewati pengenalan, layar izin lokasi tetap tampil. Tombol **Langsung cerita** membuka Ruang Cerita setelah langkah izin lokasi.
+
+- **Izin lokasi.** Tombol **Izinkan lokasi** membuka dialog Android. Siswa bisa memilih izin perkiraan atau presisi, melanjutkan dengan **Nanti saja**, atau membuka Pengaturan jika izin diblokir.
+- **Kontak wali.** Nama dan nomor wali wajib diisi saat pendaftaran dan edit profil siswa. Gunakan nomor dengan awalan `08` atau `+62` untuk menguji validasi.
+- **Walkthrough.** Tur otomatis tampil saat pertama membuka tab utama setiap peran. Penjelasan navbar hanya tersedia pada tur beranda. Di halaman lain, buka tur secara manual lewat **Panduan**. Halaman login dan registrasi tidak memiliki walkthrough.
+- **Transisi.** Navbar tetap terpasang saat berpindah tab. Konten menggunakan fade, sementara ikon dan indikator aktif beranimasi. Halaman detail menggunakan fade dan pergeseran pendek.
+
+Progres tur disimpan per akun dan layar menggunakan `shared_preferences`. Build ini menjalankan reset progres akun contoh satu kali sesudah pembaruan. Tur bisa diulang dari ikon bantuan atau maskot di kanan atas.
+
+## Peta kode
+
+| File atau folder | Tanggung jawab |
+| --- | --- |
+| [lib/main.dart](lib/main.dart), [lib/shell.dart](lib/shell.dart) | Inisialisasi, tema, pemilihan layar, dan navigasi per peran |
+| [lib/design.dart](lib/design.dart), [assets/](assets/) | Warna, tipografi, komponen bersama, font, dan ilustrasi |
+| [lib/homes.dart](lib/homes.dart), [lib/student.dart](lib/student.dart) | Beranda per peran, Ruang Cerita siswa, Komunitas, dan SOS |
+| [lib/account.dart](lib/account.dart), [lib/demo.dart](lib/demo.dart) | Akun lokal, registrasi, profil, dan data contoh |
+| [lib/staff.dart](lib/staff.dart), [lib/education.dart](lib/education.dart) | Alur Guru BK, Dinas, dan orang tua, serta pengelolaan materi dan kuis |
+| [lib/location.dart](lib/location.dart), [MainActivity.kt](android/app/src/main/kotlin/id/rekat/rekat/MainActivity.kt) | Layar izin lokasi dan komunikasi ke sistem Android |
+| [lib/tour.dart](lib/tour.dart), [lib/motion.dart](lib/motion.dart) | Sorotan walkthrough dan animasi perpindahan halaman |
+| [test/](test/) | Tes layar, alur lintas peran, navigasi, izin lokasi, dan validasi wali |
+
+ID layar mengikuti kode folder prototipe HTML, misalnya `s_02_beranda_siswa` menjadi `s02`. Lihat [daftar layar](test/screens.txt) untuk rujukan. Untuk menambah langkah walkthrough, tandai widget dengan `.explain(judul, penjelasan)`. Gunakan `last: true` jika langkahnya perlu tampil di bagian akhir tur.
+
+## Tes dan build
+
+```sh
+flutter analyze
+flutter test
+flutter build apk --release
+```
+
+APK release dihasilkan di `build/app/outputs/flutter-apk/app-release.apk`. Untuk menjalankan pengujian yang mengekspor pratinjau layar ke `build/preview/`, gunakan `flutter test test/preview.dart`.
+
+Konfigurasi release saat ini masih menggunakan kunci debug untuk distribusi internal. Siapkan konfigurasi signing produksi sebelum menerbitkan aplikasi.
+
+## Lingkup prototipe
+
+Data akun, percakapan, cerita, dan laporan berjalan dalam memori pada satu perangkat. Perubahan data contoh hilang saat proses aplikasi ditutup. Izin lokasi menggunakan dialog Android, sementara prototipe belum membaca koordinat. Materi video contoh berupa animasi lokal dan alur bukti menggunakan aset contoh.
+
+Autentikasi server, penyimpanan data lintas perangkat, unggahan media, notifikasi push, serta pengiriman SOS nyata belum terintegrasi. Gunakan data rekaan selama pengujian.
