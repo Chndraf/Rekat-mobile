@@ -320,8 +320,8 @@ extension _Accounts on _ScreenState {
     }[user.role]!;
     final teacher = user.role == 'p';
     final agency = user.role == 'di';
-    Widget avatar(double size) => teacher || agency
-        ? portrait('debby', size, agency: agency)
+    Widget avatar(double size) => teacher || agency || user.profilePhoto != null
+        ? profileAvatar(size, user.profilePhoto, user.profilePhotoRemoved)
         : CircleAvatar(
             backgroundColor: white,
             radius: size / 2,
@@ -332,9 +332,10 @@ extension _Accounts on _ScreenState {
             ),
           );
     if (id == edit) {
+      if (teacher || agency) return staffProfileEditor();
       return page('Edit profil', [
         box([
-          Center(child: avatar(96)),
+          if (student) profilePhotoEditor() else Center(child: avatar(96)),
           field('Nama lengkap', initial: user.name),
           if (student) field('Kelas', initial: user.grade),
           info('Email', user.email, sky).explain(
@@ -359,8 +360,14 @@ extension _Accounts on _ScreenState {
               caption: 'Telepon wali · wajib',
             ),
             const Text('Kontak ini tidak menghubungkan akun wali.'),
+            if (profileFormError case final error?)
+              Semantics(
+                liveRegion: true,
+                child: Text(error, style: type(13, 600, red)),
+              ),
           ],
           button('Simpan perubahan', () {
+            if (choosingProfilePhoto) return;
             if (!valid([
               'Nama lengkap',
               if (student) ...['Nama samaran', 'Nama wali', 'Telepon wali'],
@@ -380,6 +387,7 @@ extension _Accounts on _ScreenState {
               if (value('Kelas').isNotEmpty) user.grade = value('Kelas');
               user.guardian = value('Nama wali');
               user.contact = value('Telepon wali');
+              saveProfilePhoto();
             }
             back();
           }).explain(
@@ -485,7 +493,7 @@ extension _Accounts on _ScreenState {
       ),
       box([
         heading('Informasi kontak'),
-        detail('Email', user.email),
+        detail('Email', user.profileEmail ?? user.email),
         detail('Nomor telepon', user.phone),
       ], gap: 12).explain(
         'Informasi kontak',

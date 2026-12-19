@@ -15,6 +15,41 @@ void main() {
     TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
         .setMockMethodCallHandler(channel, null);
   });
+  testWidgets('Student can open photo picker and save removal', (t) async {
+    const media = MethodChannel('id.rekat/profile_media');
+    final messenger = TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
+    final account = demo.current!;
+    final guardian = account.guardian;
+    final contact = account.contact;
+    final removed = account.profilePhotoRemoved;
+    addTearDown(() {
+      messenger.setMockMethodCallHandler(media, null);
+      account.guardian = guardian;
+      account.contact = contact;
+      account.profilePhotoRemoved = removed;
+    });
+    account.guardian = 'Wali Raka';
+    account.contact = '081234567890';
+    account.profilePhotoRemoved = false;
+    var pickerOpened = false;
+    messenger.setMockMethodCallHandler(media, (call) async {
+      pickerOpened = call.method == 'pick';
+      return null;
+    });
+    await t.pumpWidget(MaterialApp(theme: appTheme(), home: const Screen('s16d')));
+    await t.pumpAndSettle();
+    await t.tap(find.text('Pilih file'));
+    await t.pumpAndSettle();
+    expect(pickerOpened, isTrue);
+    await t.tap(find.text('Hapus foto'));
+    await t.pumpAndSettle();
+    expect(account.profilePhotoRemoved, isFalse);
+    final save = find.text('Simpan perubahan');
+    await t.ensureVisible(save);
+    await t.tap(save);
+    await t.pumpAndSettle();
+    expect(account.profilePhotoRemoved, isTrue);
+  });
   test('Testing reset is scoped and runs once', () async {
     await preferences.setBool('tour.2.putra.s02', true);
     await preferences.setBool('tour.2.guru.p01', true);

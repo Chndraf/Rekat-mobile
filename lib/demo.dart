@@ -1,3 +1,5 @@
+import 'dart:typed_data';
+
 // IDs follow the original HTML folders. Only walkthrough flags go to disk.
 class Account {
   Account(
@@ -10,6 +12,9 @@ class Account {
   final String id, role, password;
   String name, alias, grade = 'XI B';
   String phone = '', guardian = '', contact = '';
+  String? profileEmail;
+  Uint8List? profilePhoto;
+  bool profilePhotoRemoved = false;
   bool location = false;
   String get email => '$id@rekat.test';
   String get home => role == 's' ? 's02' : '${role}01';

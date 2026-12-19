@@ -55,6 +55,13 @@ Widget wordmark(double size) => Text(
 Widget logo(double size) =>
     Image.asset('assets/logo-rekat.png', width: size, height: size);
 Widget wave(double size) => SvgPicture.asset('assets/reka.svg', width: size);
+Widget dinasOutlineIcon(double size, {Color color = teal}) => SvgPicture.asset(
+  'assets/logo-dinas-ppa-outline.svg',
+  width: size,
+  height: size,
+  colorFilter: ColorFilter.mode(color, BlendMode.srcIn),
+  excludeFromSemantics: true,
+);
 Widget tag(String label, [Color bg = sky, Color fg = navy]) => Container(
   padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 4),
   decoration: BoxDecoration(borderRadius: BorderRadius.circular(40), color: bg),

@@ -62,8 +62,12 @@ extension _Homes on _ScreenState {
           if (role != 'di')
             InkWell(
               onTap: () => go(tabs.last.$1),
-              child: role == 'p'
-                  ? portrait('debby', 44)
+              child: role == 'p' || (student && user.profilePhoto != null)
+                  ? profileAvatar(
+                      44,
+                      user.profilePhoto,
+                      user.profilePhotoRemoved,
+                    )
                   : CircleAvatar(
                       backgroundColor: cream,
                       radius: 22,
@@ -498,10 +502,15 @@ extension _Homes on _ScreenState {
                 target,
                 bg,
                 target == 'ko01'
-                    ? Image.asset(
-                        'assets/logo-dinas-ppa.webp',
+                    ? Container(
                         width: 42,
                         height: 42,
+                        alignment: Alignment.center,
+                        decoration: BoxDecoration(
+                          color: Colors.white70,
+                          borderRadius: BorderRadius.circular(14),
+                        ),
+                        child: dinasOutlineIcon(25),
                       )
                     : badgeIcon(icon, bg: Colors.white70, fg: fg, size: 42),
                 height: teacher ? 138 : 122,

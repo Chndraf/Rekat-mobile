@@ -15,6 +15,7 @@ part 'student.dart';
 part 'staff.dart';
 part 'education.dart';
 part 'account.dart';
+part 'staff_profile.dart';
 
 const navy = Color(0xff153853),
     sky = Color(0xffe1f4ff),
@@ -117,6 +118,9 @@ class _ScreenState extends State<Screen> {
   int filter = 0;
   final tour = GlobalKey<_TourState>();
   bool reveal = false, flag = false;
+  Uint8List? draftProfilePhoto;
+  bool draftPhotoRemoved = false, choosingProfilePhoto = false;
+  String? profilePhotoFilename, profileFormError;
   String? choice;
   String get guideKey => 'tour.2.${demo.current?.id ?? "guest"}.$id';
   @override
@@ -132,7 +136,7 @@ class _ScreenState extends State<Screen> {
     super.dispose();
   }
 
-  void refresh() => setState(() {});
+  void refresh([VoidCallback? update]) => setState(update ?? () {});
   void toast(String message) => ScaffoldMessenger.of(context)
     ..hideCurrentSnackBar()
     ..showSnackBar(SnackBar(content: Text(message)));

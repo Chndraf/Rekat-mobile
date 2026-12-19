@@ -102,7 +102,9 @@ extension _Shell on _ScreenState {
                                 : _motionDuration,
                             curve: Curves.easeOutCubic,
                             scale: chosen ? 1.08 : 1,
-                            child: Icon(icon, size: 20, color: color),
+                            child: route == 'p14a'
+                                ? dinasOutlineIcon(22, color: color)
+                                : Icon(icon, size: 20, color: color),
                           ),
                         ),
                         FittedBox(
@@ -197,11 +199,7 @@ extension _Shell on _ScreenState {
             else
               panel(
                 id == 'p14a'
-                    ? Image.asset(
-                        'assets/logo-dinas-ppa.webp',
-                        width: 28,
-                        height: 28,
-                      )
+                    ? dinasOutlineIcon(28)
                     : Icon(main.$3, size: 21, color: id == 'p05' ? red : teal),
                 radius: 12,
                 pad: id == 'p14a' ? 5 : 9,

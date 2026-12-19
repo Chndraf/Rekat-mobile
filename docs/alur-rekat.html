@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><title>REKAT • Alur pengguna</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e6f0f5;color:#15374e;font:16px "Segoe UI",sans-serif}
+nav{position:sticky;top:0;background:#13374e;padding:14px;text-align:center;z-index:1}
+a,button{display:inline-block;padding:7px 14px;color:white;text-decoration:none;font:inherit;border:0;border-radius:18px;background:transparent;cursor:pointer}
+a:hover,button{background:#006685}
+section{scroll-margin:85px;margin:28px auto;background:white;width:min(1120px,96%);padding:38px;border-radius:24px;border-top:8px solid var(--ink)}
+header,footer{display:flex;justify-content:space-between;align-items:center;color:var(--ink);font-weight:700;letter-spacing:2px;font-size:14px}
+h1{font-size:38px;margin:12px 0 0}p{margin:6px 0 19px;line-height:1.5}
+.row{display:flex;align-items:stretch;margin:10px 0;gap:26px}
+.row div{flex:1;position:relative;display:grid;place-content:center;text-align:center;border-radius:12px;background:#f2f6f9;padding:10px 6px;min-height:57px;line-height:1.32;font-weight:500}
+.row div+div:before{content:"→";position:absolute;top:50%;transform:translateY(-53%);left:-24px;color:#557586;font-size:21px}
+.row div:first-child{background:#16384f;color:white;font-weight:600}
+.row div:last-child{background:var(--tint);color:var(--ink);font-weight:650}
+.start div{background:#e1f4fc}
+small{font-size:14px;color:#476174}
+h2{font-size:16px;margin:21px 0 12px;border-bottom:1px solid #d8e5ec;padding-bottom:9px;color:var(--ink)}
+aside{background:var(--tint);padding:14px 18px;border-radius:12px;margin:19px 0;line-height:1.5}
+footer{font-size:12px;letter-spacing:.4px}
+@media screen and (max-width:760px){section{padding:17px;scroll-margin:130px}.row{display:block;margin:24px 0}.row div+div{margin-top:23px}.row div+div:before{content:"↓";left:49%;top:-13px}nav{padding:5px}a,button{font-size:14px;padding:6px}footer{display:block}}
+@page{size:A4 landscape;margin:0}
+@media print{body{background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}nav{display:none}section{width:1120px;margin:0;border-radius:0;break-after:page;zoom:.74;padding:27px 38px}section:last-child{break-after:auto}.row{margin:8px 0}}
+</style>
+<nav></nav><main></main>
+<script>
+// Satu baris per jalur. Tanda | memisahkan langkah dari kiri ke kanan.
+const maps=[
+['Siswa','#006685','#def5ff','Bercerita secara privat, berbagi di komunitas, belajar, dan meminta bantuan.',
+'Masuk atau daftar siswa|Mulai dari ceritamu|Siapa yang membaca?|Belajar lewat video|Izin lokasi|Beranda',
+'Izin lokasi bisa dilewati. Jika memilih “Langsung cerita”, siswa masuk ke Ruang Cerita setelah layar izin lokasi.',
+`Cerita|Ruang Cerita|Mulai atau lanjutkan chat|Kirim pesan|Guru BK membalas
+Komunitas|Pilih cerita|Baca detail|Komentari atau laporkan|Kirim
+Komunitas|Tulis cerita|Kirim ke Dinas|Cerita saya|Cek hasil moderasi
+Beranda · SOS|Buat permintaan|Buka detail|Cek status atau tandai salah tekan
+Detail SOS|Tambah bukti jika aman|Kamera atau berkas|Pratinjau|Lampirkan bukti
+Edukasi|Pilih materi atau video|Pelajari poin utama|Mulai kuis|Jawab atau ulangi
+Profil|Edit profil|Ubah foto atau data|Lengkapi kontak wali|Simpan perubahan
+Profil|Pilih riwayat SOS, cerita saya, atau notifikasi|Buka item|Lihat perkembangan`,
+'Kontak wali wajib diisi. Wali tidak mendapat akses ke chat. Guru BK dapat melihat bukti SOS, sedangkan Dinas hanya melihat informasi terbatas tentang permintaan.'],
+['Guru BK','#225a96','#e4efff','Mendampingi siswa, menangani SOS, dan menyampaikan laporan kepada dua penerima.',
+'Masuk sebagai Guru BK|Beranda|Pilih tugas atau tab',
+'Tab utama meliputi Beranda, Konsultasi, SOS, Dinas, dan Profil. Lonceng di beranda membuka notifikasi.',
+`Konsultasi|Pilih siswa|Buka percakapan|Tulis balasan|Kirim ke siswa
+Percakapan|Ketuk identitas siswa|Buka detail siswa|Buat catatan dan simpan atau baca ringkasan supervisi
+SOS|Pilih permintaan|Cek detail dan bukti jika ada|Konfirmasi penerimaan|Koordinasikan|Selesaikan
+Beranda|Laporan Orang Tua|Tulis judul dan ringkasan|Pratinjau|Kirim ke wali
+Dinas|Buat laporan|Tulis judul dan ringkasan|Pratinjau|Kirim ke Dinas
+Dinas|Pilih laporan|Buka detail|Cek jawaban Dinas
+Beranda|Koordinasi|Tulis pesan|Kirim ke Dinas
+Profil / Beranda|Kelola edukasi|Buat atau edit|Simpan draf atau buka pratinjau untuk menerbitkan
+Profil|Edit profil|Ubah foto, nama, atau kontak|Simpan perubahan`,
+'Status SOS yang diperbarui Guru BK terlihat di riwayat siswa. Laporan untuk wali dan Dinas dibuat secara terpisah dari percakapan privat.'],
+['Dinas','#5b4691','#eeeaff','Menjawab laporan sekolah, meninjau cerita komunitas, dan mengelola materi edukasi.',
+'Masuk sebagai Dinas|Beranda|Pilih tugas atau tab',
+'Tab utama meliputi Beranda, Laporan, Moderasi, Edukasi, dan Profil. Pilih tindakan moderasi sesuai kondisi cerita.',
+`Laporan|Pilih laporan guru|Baca ringkasan|Tulis dan simpan jawaban|Guru BK melihat jawaban
+Beranda|Koordinasi|Buka percakapan|Kirim pesan ke Guru BK
+Beranda|Pemberitahuan SOS|Buka detail|Lihat sekolah, waktu, dan status
+Moderasi|Pilih cerita|Periksa keamanan cerita|Setujui tayang|Terbit di komunitas
+Jika ada data pribadi|Samarkan informasi|Konfirmasi|Tinjau kembali
+Jika perlu revisi|Tolak cerita|Tulis alasan dan konfirmasi|Status perlu diperbaiki
+Jika sudah tayang|Pilih cerita|Turunkan cerita|Tulis alasan dan konfirmasi|Status diturunkan
+Edukasi|Buat atau edit materi|Lengkapi formulir|Simpan draf atau terbitkan
+Profil|Edit profil|Ubah foto, nama, atau kontak|Simpan perubahan`,
+'Dinas tidak melihat identitas siswa atau lampiran pribadi pada detail SOS. Guru BK yang memperbarui status penanganan.'],
+['Orang tua / wali','#136557','#def6ed','Membaca laporan Guru BK dan memilih dukungan yang sesuai untuk anak di rumah.',
+'Masuk sebagai wali|Beranda|Pilih panduan, laporan, atau tab',
+'Tab utama meliputi Beranda, Edukasi, Laporan, dan Profil. Empat panduan di beranda bisa dibuka secara terpisah.',
+`Beranda|Kenali perubahan anak|Baca panduan pengamatan|Edukasi keluarga
+Beranda|Percakapan suportif|Pelajari contoh kalimat|Edukasi keluarga
+Beranda|Dukungan keluarga|Pilih kebiasaan bersama anak|Edukasi keluarga
+Beranda|Direktori bantuan|Lihat pendamping sekolah|Baca cara membuat janji
+Edukasi|Pilih materi keluarga|Pelajari poin utama|Mulai kuis|Jawab atau ulangi
+Laporan|Pilih laporan Guru BK|Buka detail|Baca perkembangan anak dan saran pendampingan
+Profil|Edit profil|Ubah nama atau telepon|Simpan perubahan`,
+'Wali membaca ringkasan yang disiapkan Guru BK. Untuk membuat janji, wali menghubungi sekolah melalui saluran resmi di luar aplikasi.']
+];
+function row(line,kind=''){return '<div class="row '+kind+'">'+line.split('|').map(x=>'<div>'+x+'</div>').join('')+'</div>'}
+maps.forEach(([name,ink,tint,desc,start,hint,paths,note],i)=>{
+document.querySelector('nav').innerHTML+='<a href="#role'+i+'">'+name+'</a>';
+document.querySelector('main').innerHTML+=`<section id="role${i}" style="--ink:${ink};--tint:${tint}">
+<header>REKAT &nbsp; / &nbsp; ALUR PENGGUNA <span>0${i+1} &nbsp; / &nbsp; 04</span></header>
+<h1>${name}</h1><p>${desc}</p>${row(start,'start')}<small>${hint}</small>
+<h2>Pilih satu jalur &nbsp; · &nbsp; Ikuti panah dari titik awal ke hasil</h2>
+${paths.split('\n').map(x=>row(x)).join('')}
+<aside>${note}</aside><footer>Semua peran dapat keluar melalui Profil → Keluar → Masuk.<span>Prototipe lokal · SOS tidak mengirim bantuan nyata.</span></footer></section>`;
+});
+document.querySelector('nav').innerHTML+='<button onclick="print()">Cetak / PDF</button>';
+</script></html>

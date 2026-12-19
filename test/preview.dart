@@ -27,7 +27,7 @@ void main() {
     });
     Directory('build/preview').createSync(recursive: true);
     for (final id
-        in 's00location a01 a02 s01a s02 s03 s05 s06 s15a s16a p01 di01 pa01 p02 di04 di02'
+        in 's00location a01 a02 s01a s02 s03 s05 s06 s15a s16a p01 p11b p14a di01 di10 pa01 p02 di04 di02'
             .split(' ')) {
       demo.current = demo.accounts
           .where((a) => a.allows(id) && (a.role != 's' || a.id == 'putri'))

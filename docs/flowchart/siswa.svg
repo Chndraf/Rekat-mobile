@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 1188" width="1680" height="1188" font-family="Segoe UI,Arial,sans-serif">
+<title>REKAT • Siswa</title>
+<defs>
+<marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+<path d="M0 0L8 4L0 8Z" fill="#50697b"/>
+</marker>
+</defs>
+<rect width="1680" height="1188" fill="white"/>
+<text x="60" y="54.46" font-size="19" fill="#006685" font-weight="700" text-anchor="start">REKAT    /    FLOWCHART PENGGUNA</text>
+<text x="60" y="111.28" font-size="42" fill="#15374e" font-weight="700" text-anchor="start">Siswa</text>
+<text x="1618" y="57.480000000000004" font-size="22" fill="#006685" font-weight="700" text-anchor="end">01    /    04</text>
+<rect x="1029" y="84" width="42" height="24" rx="15" stroke="#006685" stroke-width="2" fill="#006685"/>
+<text x="1084" y="102.12" font-size="18" fill="#15374e" font-weight="500" text-anchor="start">Mulai / selesai</text>
+<rect x="1236" y="83" width="38" height="26" rx="10" stroke="#acc3d0" stroke-width="2" fill="white"/>
+<text x="1288" y="102.12" font-size="18" fill="#15374e" font-weight="500" text-anchor="start">Proses</text>
+<path d="M1430 80l24 16 -24 16 -24 -16Z" fill="#fff4d7" stroke="#d49220" stroke-width="2"/>
+<text x="1430" y="102.12" font-size="18" fill="#664208" font-weight="600" text-anchor="middle">
+</text>
+<text x="1470" y="102.12" font-size="18" fill="#15374e" font-weight="500" text-anchor="start">Keputusan</text>
+<rect x="55" y="159" width="110" height="72" rx="40" stroke="#006685" stroke-width="2" fill="#006685"/>
+<text x="110" y="201.46" font-size="19" fill="white" font-weight="600" text-anchor="middle">Mulai</text>
+<rect x="205" y="159" width="200" height="72" rx="10" stroke="#acc3d0" stroke-width="2" fill="white"/>
+<text x="305" y="189.87" font-size="19" fill="#15374e" font-weight="600" text-anchor="middle">Masuk atau</text>
+<text x="305" y="213.05" font-size="19" fill="#15374e" font-weight="600" text-anchor="middle">daftar siswa</text>
+<path d="M165 195H202" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="451" y="159" width="218" height="72" rx="10" stroke="#acc3d0" stroke-width="2" fill="white"/>
+<text x="560" y="189.87" font-size="19" fill="#15374e" font-weight="600" text-anchor="middle">Mulai dari</text>
+<text x="560" y="213.05" font-size="19" fill="#15374e" font-weight="600" text-anchor="middle">ceritamu</text>
+<path d="M405 195H448" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="715" y="159" width="210" height="72" rx="10" stroke="#acc3d0" stroke-width="2" fill="white"/>
+<text x="820" y="189.87" font-size="19" fill="#15374e" font-weight="600" text-anchor="middle">Siapa yang</text>
+<text x="820" y="213.05" font-size="19" fill="#15374e" font-weight="600" text-anchor="middle">membaca?</text>
+<path d="M669 195H712" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="973" y="159" width="214" height="72" rx="10" stroke="#acc3d0" stroke-width="2" fill="white"/>
+<text x="1080" y="189.87" font-size="19" fill="#15374e" font-weight="600" text-anchor="middle">Belajar lewat</text>
+<text x="1080" y="213.05" font-size="19" fill="#15374e" font-weight="600" text-anchor="middle">video</text>
+<path d="M925 195H970" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="1230.5" y="159" width="219" height="72" rx="10" stroke="#acc3d0" stroke-width="2" fill="white"/>
+<text x="1340" y="189.87" font-size="19" fill="#15374e" font-weight="600" text-anchor="middle">Izin lokasi</text>
+<text x="1340" y="213.05" font-size="19" fill="#15374e" font-weight="600" text-anchor="middle">Izinkan atau lewati</text>
+<path d="M1187 195H1227.5" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="1480" y="159" width="160" height="72" rx="10" stroke="#acc3d0" stroke-width="2" fill="white"/>
+<text x="1560" y="201.46" font-size="19" fill="#15374e" font-weight="600" text-anchor="middle">Beranda</text>
+<path d="M1449.5 195H1477" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1560 232V300H985" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M840 250l142 50 -142 50 -142 -50Z" fill="#fff4d7" stroke="#d49220" stroke-width="2"/>
+<text x="840" y="306.12" font-size="18" fill="#664208" font-weight="600" text-anchor="middle">Pilih fitur</text>
+<text x="64" y="275.12" font-size="18" fill="#006685" font-weight="500" text-anchor="start">“Langsung cerita” membuka Ruang Cerita setelah layar izin lokasi.</text>
+<path d="M840 350V378" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" />
+<path d="M220.8 378H1459.2" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" />
+<rect x="72" y="402" width="297.6" height="540" rx="17" stroke="#f2f7fa" stroke-width="2" fill="#f2f7fa"/>
+<path d="M220.8 378V405" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="77" y="408" width="287.6" height="54" rx="10" stroke="#006685" stroke-width="2" fill="#006685"/>
+<text x="220.8" y="442.14" font-size="21" fill="white" font-weight="600" text-anchor="middle">Cerita</text>
+<path d="M220.8 463V493" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="77" y="496" width="287.6" height="74" rx="10" stroke="#acc3d0" stroke-width="2" fill="white"/>
+<text x="220.8" y="538.78" font-size="17" fill="#15374e" font-weight="600" text-anchor="middle">Buka Ruang Cerita</text>
+<path d="M220.8 571V602" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M220.8 605l99 60 -99 60 -99 -60Z" fill="#fff4d7" stroke="#d49220" stroke-width="2"/>
+<text x="220.8" y="660.14" font-size="18" fill="#664208" font-weight="600" text-anchor="middle">Sudah ada</text>
+<text x="220.8" y="682.1" font-size="18" fill="#664208" font-weight="600" text-anchor="middle">percakapan?</text>
+<path d="M121.80000000000001 665h-45.80000000000001V740H145.4V767" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="145.4" y="726.78" font-size="17" fill="#006685" font-weight="700" text-anchor="middle">Ya</text>
+<rect x="75" y="770" width="140.8" height="88" rx="9" stroke="#acc3d0" stroke-width="2" fill="white"/>
+<text x="145.4" y="809.6800000000001" font-size="16" fill="#15374e" font-weight="600" text-anchor="middle">Baca pesan</text>
+<text x="145.4" y="829.2" font-size="16" fill="#15374e" font-weight="600" text-anchor="middle">sebelumnya</text>
+<path d="M145.4 859V878H220.8" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" />
+<path d="M319.8 665h45.80000000000001V740H296.20000000000005V767" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="296.20000000000005" y="726.78" font-size="17" fill="#006685" font-weight="700" text-anchor="middle">Tidak</text>
+<rect x="225.80000000000004" y="770" width="140.8" height="88" rx="9" stroke="#acc3d0" stroke-width="2" fill="white"/>
+<text x="296.20000000000005" y="809.6800000000001" font-size="16" fill="#15374e" font-weight="600" text-anchor="middle">Mulai chat</text>
+<text x="296.20000000000005" y="829.2" font-size="16" fill="#15374e" font-weight="600" text-anchor="middle">baru</text>
+<path d="M296.20000000000005 859V878H220.8" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" />
+<path d="M220.8 878V895" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="77" y="898" width="287.6" height="68" rx="10" stroke="#acc3d0" stroke-width="2" fill="white"/>
+<text x="220.8" y="927.41" font-size="17" fill="#15374e" font-weight="600" text-anchor="middle">Tulis dan kirim pesan</text>
+<text x="220.8" y="948.15" font-size="17" fill="#15374e" font-weight="600" text-anchor="middle">kepada Guru BK</text>
+<path d="M220.8 967V993" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" />
+<rect x="381.6000000000001" y="402" width="297.6" height="540" rx="17" stroke="#f2f7fa" stroke-width="2" fill="#f2f7fa"/>
+<path d="M530.4000000000001 378V405" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="386.6000000000001" y="408" width="287.6" height="54" rx="10" stroke="#006685" stroke-width="2" fill="#006685"/>
+<text x="530.4000000000001" y="442.14" font-size="21" fill="white" font-weight="600" text-anchor="middle">Komunitas</text>
+<path d="M530.4000000000001 463V493" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="386.6000000000001" y="496" width="287.6" height="74" rx="10" stroke="#acc3d0" stroke-width="2" fill="white"/>
+<text x="530.4000000000001" y="538.78" font-size="17" fill="#15374e" font-weight="600" text-anchor="middle">Buka cerita komunitas</text>
+<path d="M530.4000000000001 571V602" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M530.4000000000001 605l99 60 -99 60 -99 -60Z" fill="#fff4d7" stroke="#d49220" stroke-width="2"/>
+<text x="530.4000000000001" y="660.14" font-size="18" fill="#664208" font-weight="600" text-anchor="middle">Ingin menulis</text>
+<text x="530.4000000000001" y="682.1" font-size="18" fill="#664208" font-weight="600" text-anchor="middle">cerita?</text>
+<path d="M431.4000000000001 665h-45.80000000000001V740H455.0000000000001V767" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="455.0000000000001" y="726.78" font-size="17" fill="#006685" font-weight="700" text-anchor="middle">Ya</text>
+<rect x="384.60000000000014" y="770" width="140.8" height="88" rx="9" stroke="#acc3d0" stroke-width="2" fill="white"/>
+<text x="455.0000000000001" y="799.9200000000001" font-size="16" fill="#15374e" font-weight="600" text-anchor="middle">Tulis dan</text>
+<text x="455.0000000000001" y="819.44" font-size="16" fill="#15374e" font-weight="600" text-anchor="middle">kirim ke</text>
+<text x="455.0000000000001" y="838.96" font-size="16" fill="#15374e" font-weight="600" text-anchor="middle">Dinas</text>
+<path d="M455.0000000000001 859V878H530.4000000000001" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" />
+<path d="M629.4000000000001 665h45.80000000000001V740H605.8000000000001V767" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="605.8000000000001" y="726.78" font-size="17" fill="#006685" font-weight="700" text-anchor="middle">Tidak</text>
+<rect x="535.4000000000001" y="770" width="140.8" height="88" rx="9" stroke="#acc3d0" stroke-width="2" fill="white"/>
+<text x="605.8000000000001" y="799.9200000000001" font-size="16" fill="#15374e" font-weight="600" text-anchor="middle">Baca cerita,</text>
+<text x="605.8000000000001" y="819.44" font-size="16" fill="#15374e" font-weight="600" text-anchor="middle">komentari atau</text>
+<text x="605.8000000000001" y="838.96" font-size="16" fill="#15374e" font-weight="600" text-anchor="middle">laporkan</text>
+<path d="M605.8000000000001 859V878H530.4000000000001" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" />
+<path d="M530.4000000000001 878V895" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="386.6000000000001" y="898" width="287.6" height="68" rx="10" stroke="#acc3d0" stroke-width="2" fill="white"/>
+<text x="530.4000000000001" y="927.41" font-size="17" fill="#15374e" font-weight="600" text-anchor="middle">Cek status di Cerita saya</text>
+<text x="530.4000000000001" y="948.15" font-size="17" fill="#15374e" font-weight="600" text-anchor="middle">atau kembali ke komunitas</text>
+<path d="M530.4000000000001 967V993" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" />
+<rect x="691.2" y="402" width="297.6" height="540" rx="17" stroke="#f2f7fa" stroke-width="2" fill="#f2f7fa"/>
+<path d="M840 378V405" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="696.2" y="408" width="287.6" height="54" rx="10" stroke="#006685" stroke-width="2" fill="#006685"/>
+<text x="840" y="442.14" font-size="21" fill="white" font-weight="600" text-anchor="middle">SOS di Beranda</text>
+<path d="M840 463V493" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="696.2" y="496" width="287.6" height="74" rx="10" stroke="#acc3d0" stroke-width="2" fill="white"/>
+<text x="840" y="528.41" font-size="17" fill="#15374e" font-weight="600" text-anchor="middle">Buat permintaan SOS</text>
+<text x="840" y="549.15" font-size="17" fill="#15374e" font-weight="600" text-anchor="middle">dan lihat detail</text>
+<path d="M840 571V602" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M840 605l99 60 -99 60 -99 -60Z" fill="#fff4d7" stroke="#d49220" stroke-width="2"/>
+<text x="840" y="660.14" font-size="18" fill="#664208" font-weight="600" text-anchor="middle">Aman untuk</text>
+<text x="840" y="682.1" font-size="18" fill="#664208" font-weight="600" text-anchor="middle">beri bukti?</text>
+<path d="M741 665h-45.80000000000001V740H764.6V767" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="764.6" y="726.78" font-size="17" fill="#006685" font-weight="700" text-anchor="middle">Ya</text>
+<rect x="694.2" y="770" width="140.8" height="88" rx="9" stroke="#acc3d0" stroke-width="2" fill="white"/>
+<text x="764.6" y="799.9200000000001" font-size="16" fill="#15374e" font-weight="600" text-anchor="middle">Pilih berkas</text>
+<text x="764.6" y="819.44" font-size="16" fill="#15374e" font-weight="600" text-anchor="middle">dan periksa</text>
+<text x="764.6" y="838.96" font-size="16" fill="#15374e" font-weight="600" text-anchor="middle">pratinjau</text>
+<path d="M764.6 859V878H840" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" />
+<path d="M939 665h45.80000000000001V740H915.4V767" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="915.4" y="726.78" font-size="17" fill="#006685" font-weight="700" text-anchor="middle">Tidak</text>
+<rect x="845" y="770" width="140.8" height="88" rx="9" stroke="#acc3d0" stroke-width="2" fill="white"/>
+<text x="915.4" y="809.6800000000001" font-size="16" fill="#15374e" font-weight="600" text-anchor="middle">Lewati</text>
+<text x="915.4" y="829.2" font-size="16" fill="#15374e" font-weight="600" text-anchor="middle">lampiran</text>
+<path d="M915.4 859V878H840" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" />
+<path d="M840 878V895" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="696.2" y="898" width="287.6" height="68" rx="10" stroke="#acc3d0" stroke-width="2" fill="white"/>
+<text x="840" y="927.41" font-size="17" fill="#15374e" font-weight="600" text-anchor="middle">Pantau status SOS</text>
+<text x="840" y="948.15" font-size="17" fill="#15374e" font-weight="600" text-anchor="middle">di riwayat permintaan</text>
+<path d="M840 967V993" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" />
+<rect x="1000.8000000000002" y="402" width="297.6" height="540" rx="17" stroke="#f2f7fa" stroke-width="2" fill="#f2f7fa"/>
+<path d="M1149.6000000000001 378V405" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="1005.8000000000002" y="408" width="287.6" height="54" rx="10" stroke="#006685" stroke-width="2" fill="#006685"/>
+<text x="1149.6000000000001" y="442.14" font-size="21" fill="white" font-weight="600" text-anchor="middle">Edukasi</text>
+<path d="M1149.6000000000001 463V493" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="1005.8000000000002" y="496" width="287.6" height="74" rx="10" stroke="#acc3d0" stroke-width="2" fill="white"/>
+<text x="1149.6000000000001" y="528.41" font-size="17" fill="#15374e" font-weight="600" text-anchor="middle">Pilih video atau materi</text>
+<text x="1149.6000000000001" y="549.15" font-size="17" fill="#15374e" font-weight="600" text-anchor="middle">dan baca ringkasannya</text>
+<path d="M1149.6000000000001 571V602" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1149.6000000000001 605l99 60 -99 60 -99 -60Z" fill="#fff4d7" stroke="#d49220" stroke-width="2"/>
+<text x="1149.6000000000001" y="660.14" font-size="18" fill="#664208" font-weight="600" text-anchor="middle">Ingin mulai</text>
+<text x="1149.6000000000001" y="682.1" font-size="18" fill="#664208" font-weight="600" text-anchor="middle">kuis?</text>
+<path d="M1050.6000000000001 665h-45.80000000000001V740H1074.2V767" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="1074.2" y="726.78" font-size="17" fill="#006685" font-weight="700" text-anchor="middle">Ya</text>
+<rect x="1003.8000000000001" y="770" width="140.8" height="88" rx="9" stroke="#acc3d0" stroke-width="2" fill="white"/>
+<text x="1074.2" y="809.6800000000001" font-size="16" fill="#15374e" font-weight="600" text-anchor="middle">Jawab soal</text>
+<text x="1074.2" y="829.2" font-size="16" fill="#15374e" font-weight="600" text-anchor="middle">dan cek hasil</text>
+<path d="M1074.2 859V878H1149.6000000000001" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" />
+<path d="M1248.6000000000001 665h45.80000000000001V740H1225.0000000000002V767" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="1225.0000000000002" y="726.78" font-size="17" fill="#006685" font-weight="700" text-anchor="middle">Tidak</text>
+<rect x="1154.6000000000001" y="770" width="140.8" height="88" rx="9" stroke="#acc3d0" stroke-width="2" fill="white"/>
+<text x="1225.0000000000002" y="809.6800000000001" font-size="16" fill="#15374e" font-weight="600" text-anchor="middle">Kembali ke</text>
+<text x="1225.0000000000002" y="829.2" font-size="16" fill="#15374e" font-weight="600" text-anchor="middle">daftar materi</text>
+<path d="M1225.0000000000002 859V878H1149.6000000000001" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" />
+<path d="M1149.6000000000001 878V895" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="1005.8000000000002" y="898" width="287.6" height="68" rx="10" stroke="#acc3d0" stroke-width="2" fill="white"/>
+<text x="1149.6000000000001" y="927.41" font-size="17" fill="#15374e" font-weight="600" text-anchor="middle">Pilih materi lain atau</text>
+<text x="1149.6000000000001" y="948.15" font-size="17" fill="#15374e" font-weight="600" text-anchor="middle">buka Ruang Cerita</text>
+<path d="M1149.6000000000001 967V993" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" />
+<rect x="1310.4" y="402" width="297.6" height="540" rx="17" stroke="#f2f7fa" stroke-width="2" fill="#f2f7fa"/>
+<path d="M1459.2 378V405" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="1315.4" y="408" width="287.6" height="54" rx="10" stroke="#006685" stroke-width="2" fill="#006685"/>
+<text x="1459.2" y="442.14" font-size="21" fill="white" font-weight="600" text-anchor="middle">Profil</text>
+<path d="M1459.2 463V493" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="1315.4" y="496" width="287.6" height="74" rx="10" stroke="#acc3d0" stroke-width="2" fill="white"/>
+<text x="1459.2" y="538.78" font-size="17" fill="#15374e" font-weight="600" text-anchor="middle">Buka profil siswa</text>
+<path d="M1459.2 571V602" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1459.2 605l99 60 -99 60 -99 -60Z" fill="#fff4d7" stroke="#d49220" stroke-width="2"/>
+<text x="1459.2" y="660.14" font-size="18" fill="#664208" font-weight="600" text-anchor="middle">Ingin edit</text>
+<text x="1459.2" y="682.1" font-size="18" fill="#664208" font-weight="600" text-anchor="middle">profil?</text>
+<path d="M1360.2 665h-45.80000000000001V740H1383.8V767" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="1383.8" y="726.78" font-size="17" fill="#006685" font-weight="700" text-anchor="middle">Ya</text>
+<rect x="1313.3999999999999" y="770" width="140.8" height="88" rx="9" stroke="#acc3d0" stroke-width="2" fill="white"/>
+<text x="1383.8" y="799.9200000000001" font-size="16" fill="#15374e" font-weight="600" text-anchor="middle">Ubah data</text>
+<text x="1383.8" y="819.44" font-size="16" fill="#15374e" font-weight="600" text-anchor="middle">atau foto dan</text>
+<text x="1383.8" y="838.96" font-size="16" fill="#15374e" font-weight="600" text-anchor="middle">isi kontak wali</text>
+<path d="M1383.8 859V878H1459.2" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" />
+<path d="M1558.2 665h45.80000000000001V740H1534.6000000000001V767" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="1534.6000000000001" y="726.78" font-size="17" fill="#006685" font-weight="700" text-anchor="middle">Tidak</text>
+<rect x="1464.2" y="770" width="140.8" height="88" rx="9" stroke="#acc3d0" stroke-width="2" fill="white"/>
+<text x="1534.6000000000001" y="799.9200000000001" font-size="16" fill="#15374e" font-weight="600" text-anchor="middle">Buka riwayat</text>
+<text x="1534.6000000000001" y="819.44" font-size="16" fill="#15374e" font-weight="600" text-anchor="middle">atau lihat</text>
+<text x="1534.6000000000001" y="838.96" font-size="16" fill="#15374e" font-weight="600" text-anchor="middle">notifikasi</text>
+<path d="M1534.6000000000001 859V878H1459.2" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" />
+<path d="M1459.2 878V895" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="1315.4" y="898" width="287.6" height="68" rx="10" stroke="#acc3d0" stroke-width="2" fill="white"/>
+<text x="1459.2" y="927.41" font-size="17" fill="#15374e" font-weight="600" text-anchor="middle">Simpan perubahan atau</text>
+<text x="1459.2" y="948.15" font-size="17" fill="#15374e" font-weight="600" text-anchor="middle">baca detail aktivitas</text>
+<path d="M1459.2 967V993" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" />
+<path d="M220.8 993H1459.2" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" />
+<path d="M840 993V1011" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M840 1014l152 50 -152 50 -152 -50Z" fill="#fff4d7" stroke="#d49220" stroke-width="2"/>
+<text x="840" y="1070.12" font-size="18" fill="#664208" font-weight="600" text-anchor="middle">Pilih fitur lain?</text>
+<path d="M688 1064H32V300H695" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="592" y="1051.46" font-size="19" fill="#006685" font-weight="600" text-anchor="middle">Ya</text>
+<path d="M992 1064H1140" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="1066" y="1051.12" font-size="18" fill="#006685" font-weight="600" text-anchor="middle">Tidak</text>
+<rect x="1143" y="1033" width="234" height="62" rx="10" stroke="#acc3d0" stroke-width="2" fill="white"/>
+<text x="1260" y="1070.46" font-size="19" fill="#15374e" font-weight="600" text-anchor="middle">Profil → Keluar</text>
+<path d="M1378 1064H1450" fill="none" stroke="#50697b" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="1454" y="1033" width="160" height="62" rx="36" stroke="#006685" stroke-width="2" fill="#006685"/>
+<text x="1534" y="1070.46" font-size="19" fill="white" font-weight="600" text-anchor="middle">Selesai</text>
+<text x="840" y="1157.46" font-size="19" fill="#15374e" font-weight="500" text-anchor="middle">Bukti SOS hanya dapat dilihat Guru BK. Kontak wali wajib diisi dan tidak memberi akses ke percakapan siswa.</text>
+</svg>
